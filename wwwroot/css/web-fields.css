@@ -1,0 +1,288 @@
+/* Shared segmented fields. Display settings supply physical margins and padding. */
+.web-field{
+    --wf-font-family:var(--web-field-font-family,Tajawal,'Segoe UI',sans-serif);
+    --wf-font-size:var(--web-field-font-size,20px);
+    --wf-font-weight:var(--web-field-font-weight,400);
+    --wf-font-style:var(--web-field-font-style,normal);
+    --wf-text-decoration:var(--web-field-text-decoration,none);
+    --wf-fore-color:var(--web-field-fore-color,#090f59);
+    --wf-back-color:var(--web-field-back-color,#fff);
+    --wf-border-color:var(--web-field-border-color,#547be9);
+    --wf-border-width:var(--web-field-border-width,2px);
+    --wf-border-style:var(--web-field-border-style,solid);
+    --wf-border-radius:var(--web-field-border-radius,12px);
+    --wf-label-width:var(--web-field-label-width,140px);
+    --wf-label-font:var(--web-field-label-font,Tajawal,'Segoe UI',sans-serif);
+    --wf-label-size:var(--web-field-label-size,20px);
+    --wf-label-weight:var(--web-field-label-weight,700);
+    --wf-label-style:var(--web-field-label-style,normal);
+    --wf-label-decoration:var(--web-field-label-decoration,none);
+    --wf-label-fore:var(--web-field-label-fore,#090f59);
+    --wf-label-back:var(--web-field-label-back,#dbe8fc);
+    --wf-label-align:var(--web-field-label-align,center);
+    --wf-icon-display:var(--web-field-icon-display,block);
+    --wf-icon-size:var(--web-field-icon-size,23px);
+    --wf-height:var(--web-field-height,52px);
+    --wf-margin-top:var(--web-field-margin-top,0px);
+    --wf-margin-right:var(--web-field-margin-right,0px);
+    --wf-margin-bottom:var(--web-field-margin-bottom,0px);
+    --wf-margin-left:var(--web-field-margin-left,0px);
+    --wf-padding-top:var(--web-field-padding-top,8px);
+    --wf-padding-right:var(--web-field-padding-right,16px);
+    --wf-padding-bottom:var(--web-field-padding-bottom,8px);
+    --wf-padding-left:var(--web-field-padding-left,16px);
+    display:grid;
+    grid-template-columns:minmax(0,var(--wf-column-label-width,var(--wf-label-width))) minmax(0,1fr);
+    align-items:stretch;
+    position:relative;
+    isolation:isolate;
+    min-width:0;
+    max-width:none;
+    flex:none;
+    min-height:var(--wf-height);
+    margin:var(--wf-margin-top) var(--wf-margin-right) var(--wf-margin-bottom) var(--wf-margin-left);
+    padding:0;
+    border:var(--wf-border-width) var(--wf-border-style) var(--wf-border-color);
+    border-radius:var(--wf-border-radius);
+    background:var(--wf-back-color);
+    color:var(--wf-fore-color);
+    font-family:var(--wf-font-family);
+    direction:rtl;
+    overflow:visible;
+    box-sizing:border-box;
+}
+.web-field-notes{
+    --wf-font-family:var(--web-notes-font-family,var(--web-field-font-family,Tajawal,'Segoe UI',sans-serif));
+    --wf-font-size:var(--web-notes-font-size,var(--web-field-font-size,20px));
+    --wf-font-weight:var(--web-notes-font-weight,var(--web-field-font-weight,400));
+    --wf-font-style:var(--web-notes-font-style,var(--web-field-font-style,normal));
+    --wf-text-decoration:var(--web-notes-text-decoration,var(--web-field-text-decoration,none));
+    --wf-fore-color:var(--web-notes-fore-color,var(--web-field-fore-color,#090f59));
+    --wf-back-color:var(--web-notes-back-color,var(--web-field-back-color,#fff));
+    --wf-border-color:var(--web-notes-border-color,var(--web-field-border-color,#547be9));
+    --wf-border-width:var(--web-notes-border-width,var(--web-field-border-width,2px));
+    --wf-border-style:var(--web-notes-border-style,var(--web-field-border-style,solid));
+    --wf-border-radius:var(--web-notes-border-radius,var(--web-field-border-radius,12px));
+    --wf-label-width:var(--web-notes-label-width,var(--web-field-label-width,140px));
+    --wf-label-font:var(--web-notes-label-font,var(--web-field-label-font,Tajawal,'Segoe UI',sans-serif));
+    --wf-label-size:var(--web-notes-label-size,var(--web-field-label-size,20px));
+    --wf-label-weight:var(--web-notes-label-weight,var(--web-field-label-weight,700));
+    --wf-label-style:var(--web-notes-label-style,var(--web-field-label-style,normal));
+    --wf-label-decoration:var(--web-notes-label-decoration,var(--web-field-label-decoration,none));
+    --wf-label-fore:var(--web-notes-label-fore,var(--web-field-label-fore,#090f59));
+    --wf-label-back:var(--web-notes-label-back,var(--web-field-label-back,#dbe8fc));
+    --wf-label-align:var(--web-notes-label-align,var(--web-field-label-align,center));
+    --wf-icon-display:var(--web-notes-icon-display,var(--web-field-icon-display,block));
+    --wf-icon-size:var(--web-notes-icon-size,var(--web-field-icon-size,23px));
+    --wf-height:var(--web-notes-height,110px);
+    --wf-margin-top:var(--web-notes-margin-top,var(--web-field-margin-top,0px));
+    --wf-margin-right:var(--web-notes-margin-right,var(--web-field-margin-right,0px));
+    --wf-margin-bottom:var(--web-notes-margin-bottom,var(--web-field-margin-bottom,0px));
+    --wf-margin-left:var(--web-notes-margin-left,var(--web-field-margin-left,0px));
+    --wf-padding-top:var(--web-notes-padding-top,var(--web-field-padding-top,8px));
+    --wf-padding-right:var(--web-notes-padding-right,var(--web-field-padding-right,16px));
+    --wf-padding-bottom:var(--web-notes-padding-bottom,var(--web-field-padding-bottom,8px));
+    --wf-padding-left:var(--web-notes-padding-left,var(--web-field-padding-left,16px));
+}
+.web-field.web-field-notes{min-height:var(--wf-height);height:auto}
+.web-field .web-field-label{
+    grid-column:1;
+    grid-row:1 / span 2;
+    display:flex;
+    align-items:center;
+    justify-content:var(--wf-label-align);
+    min-width:0;
+    margin:0;
+    padding:var(--wf-padding-top) var(--wf-padding-right) var(--wf-padding-bottom) var(--wf-padding-left);
+    gap:6px;
+    border:0;
+    border-left:var(--wf-border-width) var(--wf-border-style) var(--wf-border-color);
+    border-radius:0 calc(var(--wf-border-radius) - var(--wf-border-width)) calc(var(--wf-border-radius) - var(--wf-border-width)) 0;
+    background:var(--wf-label-back);
+    color:var(--wf-label-fore);
+    font-family:var(--wf-label-font);
+    font-size:var(--wf-label-size);
+    font-weight:var(--wf-label-weight);
+    font-style:var(--wf-label-style);
+    text-decoration:var(--wf-label-decoration);
+    text-align:var(--wf-label-align);
+    line-height:1.2;
+    overflow-wrap:anywhere;
+    box-sizing:border-box;
+}
+.web-field .web-field-icon{
+    display:var(--wf-icon-display);
+    width:var(--wf-icon-size);
+    height:var(--wf-icon-size);
+    flex:0 0 var(--wf-icon-size);
+    margin-left:0;
+    object-fit:contain;
+}
+.web-field-notes .web-field-label{
+    align-items:var(--web-notes-label-vertical,center);
+    justify-content:center;
+    text-align:center;
+}
+.web-field .web-field-icon-mask{
+    background-color:currentColor;
+    -webkit-mask-image:var(--web-field-icon-image);
+    mask-image:var(--web-field-icon-image);
+    -webkit-mask-size:contain;
+    mask-size:contain;
+    -webkit-mask-position:center;
+    mask-position:center;
+    -webkit-mask-repeat:no-repeat;
+    mask-repeat:no-repeat;
+}
+.web-field-refresh-label{position:relative;cursor:pointer;transition:background-color .15s ease,box-shadow .15s ease}
+.web-field-refresh-label:not([aria-disabled=true]):hover{background:color-mix(in srgb,var(--wf-label-back,#d4e5ff) 88%,var(--wf-border-color,#547be9) 12%)}
+.web-field-refresh-label:focus-visible{outline:2px solid var(--wf-border-color,#547be9);outline-offset:-3px}
+.web-field-refresh-label[aria-disabled=true]{cursor:default}
+.web-field-refresh-spinner{display:inline-block;flex:0 0 12px;width:12px;height:12px;margin-inline-start:6px;border:2px solid currentColor;border-inline-end-color:transparent;border-radius:50%;animation:web-field-refresh-spin .8s linear infinite}
+.web-field-refresh-spinner[hidden],.web-field-refresh-status[hidden]{display:none}
+.web-field-refresh-status{grid-column:1 / -1;margin:0;padding:3px 8px;color:#a32222;font-size:.75em;line-height:1.4;overflow-wrap:anywhere}
+@keyframes web-field-refresh-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.web-field-refresh-spinner{animation:none}}
+.web-field .web-field-editor{
+    grid-column:2;
+    grid-row:1;
+    display:flex;
+    align-items:stretch;
+    position:relative;
+    flex:1;
+    min-width:0;
+    min-height:calc(var(--wf-height) - 2 * var(--wf-border-width));
+    margin:0;
+    padding:var(--wf-padding-top) var(--wf-padding-right) var(--wf-padding-bottom) var(--wf-padding-left);
+    border-radius:calc(var(--wf-border-radius) - var(--wf-border-width)) 0 0 calc(var(--wf-border-radius) - var(--wf-border-width));
+    background:var(--wf-back-color);
+    box-sizing:border-box;
+}
+.web-field .web-field-editor input,
+.web-field .web-field-editor select,
+.web-field .web-field-editor textarea{
+    flex:1;
+    width:100%;
+    min-width:0;
+    min-height:0;
+    margin:0;
+    padding:0;
+    border:0;
+    border-radius:0;
+    background:transparent;
+    color:var(--wf-fore-color);
+    font-family:var(--wf-font-family);
+    font-size:var(--wf-font-size);
+    font-weight:var(--wf-font-weight);
+    font-style:var(--wf-font-style);
+    text-decoration:var(--wf-text-decoration);
+    line-height:1.4;
+    box-shadow:none;
+    box-sizing:border-box;
+}
+.web-field .web-field-editor input:focus,
+.web-field .web-field-editor select:focus,
+.web-field .web-field-editor textarea:focus{outline:none;box-shadow:none}
+.web-field:focus-within{z-index:3;box-shadow:0 0 0 3px color-mix(in srgb,var(--wf-border-color) 16%,transparent)}
+.web-field .web-field-editor input::placeholder,
+.web-field .web-field-editor textarea::placeholder{color:var(--wf-fore-color);opacity:.55}
+.web-field-number .web-field-editor input,
+.web-field-amount .web-field-editor input,
+.web-field-date .web-field-editor input{direction:ltr;text-align:left}
+.web-field-number .web-field-editor input,.web-field-amount .web-field-editor input,input[inputmode=decimal]{text-align:center}
+.web-field-notes .web-field-editor textarea{resize:vertical;min-height:calc(var(--wf-height) - var(--wf-padding-top) - var(--wf-padding-bottom) - 2 * var(--wf-border-width))}
+.web-field .web-field-editor > .account-combobox{flex:1;width:0;min-width:0;min-height:0;border:0;background:transparent;position:relative;overflow:visible}
+.web-field .account-combobox>input{min-height:0;padding:0 0 0 28px;text-align:right;font-size:var(--wf-font-size);text-overflow:ellipsis}
+.web-field .account-toggle{position:absolute;left:0;top:50%;transform:translateY(-50%);width:26px;height:26px;padding:2px;margin:0;background:transparent}
+.web-field .web-field-select-native{position:absolute!important;opacity:0;width:1px!important;height:1px!important;min-height:0;pointer-events:none}
+.web-field-short-label .web-field-caption{white-space:nowrap;overflow-wrap:normal}
+.web-field .web-field-label{min-width:0;max-width:none;flex:none}
+.backend-fields,.receipt-fields,.form-grid,.report-filters{align-items:stretch}
+.web-checkbox{align-self:center;align-items:center}
+.web-field .account-toggle,
+.web-field .web-field-pin,
+.web-field .web-field-calendar{
+    display:inline-grid;
+    place-items:center;
+    flex:0 0 calc(var(--wf-icon-size) + 6px);
+    width:calc(var(--wf-icon-size) + 6px);
+    height:var(--wf-icon-size);
+    align-self:center;
+    min-height:0;
+    margin:0 6px 0 0;
+    padding:0;
+    border:0;
+    border-radius:6px;
+    background:transparent;
+    color:var(--wf-border-color);
+    box-shadow:none;
+    cursor:pointer;
+}
+.web-field .account-toggle img,
+.web-field .web-field-pin img,
+.web-field .web-field-calendar img,
+.web-field .web-field-pin svg,
+.web-field .web-field-calendar svg{display:block;width:var(--wf-icon-size);height:var(--wf-icon-size);object-fit:contain}
+.web-field .account-toggle:hover,
+.web-field .web-field-pin:hover,
+.web-field .web-field-calendar:hover{background:color-mix(in srgb,var(--wf-border-color) 10%,transparent)}
+.web-field .web-field-pin[aria-pressed=true],
+.web-field .web-field-pin.is-pinned{background:color-mix(in srgb,var(--wf-border-color) 14%,transparent);color:var(--wf-fore-color)}
+.web-field .account-options{
+    position:absolute;
+    z-index:1002;
+    top:calc(100% + var(--wf-padding-bottom) + var(--wf-border-width));
+    right:0;
+    left:0;
+    width:auto;
+    min-width:100%;
+    max-height:260px;
+    margin:0;
+    padding:4px;
+    overflow:auto;
+    border:1px solid var(--wf-border-color);
+    border-radius:8px;
+    background:var(--wf-back-color);
+    color:var(--wf-fore-color);
+    box-shadow:0 8px 24px #10275725;
+}
+.web-field .account-option{font-family:var(--wf-font-family);font-size:var(--wf-font-size);color:var(--wf-fore-color);white-space:normal;overflow-wrap:anywhere}
+.web-field .web-field-amount-words{
+    grid-column:2;
+    grid-row:2;
+    min-width:0;
+    margin:0;
+    padding:0 var(--wf-padding-right) var(--wf-padding-bottom) var(--wf-padding-left);
+    color:var(--wf-fore-color);
+    font-family:var(--wf-font-family);
+    font-size:calc(var(--wf-font-size) * .72);
+    font-weight:400;
+    line-height:1.5;
+    direction:rtl;
+    overflow-wrap:anywhere;
+}
+.web-field .web-field-amount-words:empty{display:none}
+.web-field .web-field-date-native{position:absolute;width:1px!important;height:1px!important;min-height:1px!important;padding:0!important;opacity:0;pointer-events:none;bottom:0;right:0}
+.web-field.is-disabled{opacity:.55}
+.web-field button:disabled{opacity:.45;cursor:default}
+.web-field button:focus-visible{outline:2px solid var(--wf-border-color);outline-offset:2px}
+@media(max-width:650px){
+    .web-field{grid-template-columns:minmax(0,min(var(--wf-column-label-width,var(--wf-label-width)),60%)) minmax(0,1fr)}
+    .web-field-refresh-spinner{position:absolute;top:3px;inset-inline-end:3px;width:12px;height:12px;margin:0;pointer-events:none}
+}
+
+/* The same compact period editor is used by receipts, reports and record filters. */
+.report-date-period{position:relative;display:inline-block;flex:0 0 auto;justify-self:start;align-self:center;grid-column:span 3;min-width:0;width:calc(var(--period-mode-width,140px) + var(--period-date-count,1) * var(--period-date-width,150px) + 2 * var(--web-field-border-width,1px));max-width:100%;margin:var(--web-field-margin-top,0) var(--web-field-margin-right,0) var(--web-field-margin-bottom,0) var(--web-field-margin-left,0);z-index:10}
+.report-date-compound{display:grid;grid-template-columns:var(--period-mode-width,140px) repeat(var(--period-date-count,1),var(--period-date-width,150px));direction:rtl;min-height:var(--web-field-height,37px);border:var(--web-field-border-width,1px) var(--web-field-border-style,solid) var(--web-field-border-color,#547be9);border-radius:var(--web-field-border-radius,7px);background:var(--web-field-back-color,#fff);min-width:0;overflow:visible}
+.report-date-mode{display:flex;min-width:0;border-left:var(--web-field-border-width,1px) var(--web-field-border-style,solid) var(--web-field-border-color,#547be9)}
+.report-date-mode select{width:100%;min-width:0;min-height:0;margin:0;padding:var(--web-field-padding-top,5px) var(--web-field-padding-right,12px) var(--web-field-padding-bottom,5px) calc(var(--web-field-padding-left,12px) + 20px);border:0;border-radius:0;background-color:transparent;background-position:8px center;color:var(--web-field-fore-color,#090f59);font-family:var(--web-field-font-family,Tajawal);font-size:var(--web-field-font-size,18.6px);font-weight:var(--web-field-font-weight,700);font-style:var(--web-field-font-style,normal);text-decoration:var(--web-field-text-decoration,none)}
+.report-date-first{display:flex;min-width:0}
+.period-date-editor.web-field{display:flex;margin:0;width:100%;min-width:0;min-height:0;border:0;border-radius:0;box-shadow:none}
+.period-date-editor.web-field .web-field-editor{flex:1;width:100%;min-width:0;min-height:0;border-radius:0;background:transparent}
+.period-date-editor.web-field .web-field-editor>input:not(.web-field-date-native){width:0;flex:1;min-width:0;text-align:center}
+.report-date-end{position:relative;display:flex;min-width:0}
+.report-date-end:before{content:'';position:absolute;inset:0 0 0 auto;border-right:var(--web-field-border-width,1px) var(--web-field-border-style,solid) var(--web-field-border-color,#547be9);pointer-events:none;z-index:1}
+.report-date-period.period-range{--period-date-count:2}
+.report-date-period [hidden]{display:none!important}
+.record-filter-row.report-filters{display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:8px}
+@media(max-width:600px){.report-date-period{grid-column:1/-1;justify-self:start}}

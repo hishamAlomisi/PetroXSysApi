@@ -1,0 +1,79 @@
+[
+  {
+    "template": "import-bill",
+    "source": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.PL.stationSystem.reports.rpt_imports.rdlc",
+    "sourceSha256": "EA40006A177DBB73414C796D368F5B616CAB597557A06D8EA8A22642C54AFFF6",
+    "copySha256": "EA40006A177DBB73414C796D368F5B616CAB597557A06D8EA8A22642C54AFFF6",
+    "sourceReadOnly": true
+  },
+  {
+    "template": "simple-trade",
+    "source": "D:\\TestApp\\PetroXSys\\dataAcess\\dataAcess.Reports.simpleTiesRpt.rdlc",
+    "sourceSha256": "B5045E9C9FC60E3926B1B57D84320EE0225CFBCAAF6D4F8592B089948480922A",
+    "copySha256": "B5045E9C9FC60E3926B1B57D84320EE0225CFBCAAF6D4F8592B089948480922A",
+    "sourceReadOnly": true
+  },
+  {
+    "template": "sale-bill",
+    "source": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.PL.stationSystem.reports.rpt_saleBill.rdlc",
+    "sourceSha256": "9769541B6D166EB63E71C6E15EFC1A4197991806FCF9AED8D989161500CDF4EE",
+    "copySha256": "9769541B6D166EB63E71C6E15EFC1A4197991806FCF9AED8D989161500CDF4EE",
+    "sourceReadOnly": true
+  },
+  {
+    "template": "account-directory-plain",
+    "source": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.Report_withoutClish.AllAccountsRpt.rdlc",
+    "sourceSha256": "78CD0BB77184DE4CD129D88E4B00DA903E3306F126A601A14C3F27D341AF5B07",
+    "copySha256": "78CD0BB77184DE4CD129D88E4B00DA903E3306F126A601A14C3F27D341AF5B07",
+    "sourceReadOnly": true
+  },
+  {
+    "template": "buy-bill",
+    "source": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.PL.stationSystem.reports.rpt_buyBill.rdlc",
+    "sourceSha256": "B359D3163171CC0E28E231AF409E5C7B5A9B4695EDD9EC8A4E8D0DF418821C93",
+    "copySha256": "B359D3163171CC0E28E231AF409E5C7B5A9B4695EDD9EC8A4E8D0DF418821C93",
+    "sourceReadOnly": true
+  },
+  {
+    "template": "special-buy",
+    "source": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.PL.stationSystem.reports.specialBuyRpt.rdlc",
+    "sourceSha256": "7992EEA9E913840E78B0CDCEEB3F8703629D9059109D54529135840949C2ECEA",
+    "copySha256": "7992EEA9E913840E78B0CDCEEB3F8703629D9059109D54529135840949C2ECEA",
+    "sourceReadOnly": true
+  },
+  {
+    "template": "return-bill",
+    "source": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.PL.stationSystem.reports.rpt_returnSalse.rdlc",
+    "sourceSha256": "FE9B5E33E459F0681ED4927C86586D92419BC90CA1EFA438BF82180A7922131A",
+    "copySha256": "FE9B5E33E459F0681ED4927C86586D92419BC90CA1EFA438BF82180A7922131A",
+    "sourceReadOnly": true
+  },
+  {
+    "template": "account-directory",
+    "source": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.Report.AllAccountsRpt.rdlc",
+    "sourceSha256": "58589F8E2B4D12662D4C9290CC6E41B04BA33DBF1B10243085EDA576F030DA02",
+    "copySha256": "58589F8E2B4D12662D4C9290CC6E41B04BA33DBF1B10243085EDA576F030DA02",
+    "sourceReadOnly": true
+  },
+  {
+    "template": "mixed-journal",
+    "source": "D:\\TestApp\\PetroXSys\\dataAcess\\dataAcess.Reports.MixesTies.rdlc",
+    "sourceSha256": "9EF6317C9FC6B347AFFC327E806767FA2853046D7BBD177D845AC24E9CE5C609",
+    "copySha256": "9EF6317C9FC6B347AFFC327E806767FA2853046D7BBD177D845AC24E9CE5C609",
+    "sourceReadOnly": true
+  },
+  {
+    "template": "account-closure",
+    "source": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.Report.AllAccountReport.rdlc",
+    "sourceSha256": "529619CB487570482F750DB7C5379CB9F14AF253A8B5FECC63B7302DD1EB94F7",
+    "copySha256": "529619CB487570482F750DB7C5379CB9F14AF253A8B5FECC63B7302DD1EB94F7",
+    "sourceReadOnly": true
+  },
+  {
+    "template": "account-closure-plain",
+    "source": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.Report_withoutClish.AllAccountReport.rdlc",
+    "sourceSha256": "6C4B8BC73B989600D4F5212E3D7DB9BD9C14E557EB5522DDD3B7CD1C8976A523",
+    "copySha256": "6C4B8BC73B989600D4F5212E3D7DB9BD9C14E557EB5522DDD3B7CD1C8976A523",
+    "sourceReadOnly": true
+  }
+]

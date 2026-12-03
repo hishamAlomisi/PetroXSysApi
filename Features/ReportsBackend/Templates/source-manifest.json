@@ -1,0 +1,57 @@
+[
+  {
+    "file": "currency-differences-detail.rdlc",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.Report.AccountReport.rdlc",
+    "sha256": "18f799071ad72ff036d4c1dc338743a13e695b9a67ffd08f0f573f01d2f84c8f"
+  },
+  {
+    "file": "currency-differences-compact.rdlc",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.Report.AccountReportNotDetails.rdlc",
+    "sha256": "d548e8387aa30d2b8c40e7b6e6e3f9a368437095008297a9f920f64a5da6a3ec"
+  },
+  {
+    "file": "trial-balance.rdlc",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\dataAcess\\dataAcess.Reports.rptTrialBalance.rdlc",
+    "sha256": "082b4cbb1ad7b181ea0667f1ac7ffd79dc99ad31a6d548b84bf23beec8b2abd6"
+  },
+  {
+    "file": "monthly-balances.rdlc",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.Report.MonthAmounts.rdlc",
+    "sha256": "f539462080855004366cea6bac55f61fd41407079d8432564f64fc55e44a70f5"
+  },
+  {
+    "file": "amanat-remaining.rdlc",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.PL.stationSystem.reports.salseDetailsRpt.rdlc",
+    "sha256": "8d4938ddc6ac96611e5754660a99210b79bc52d39de5579220069b12c815b8d7"
+  },
+  {
+    "file": "amanat-movements.rdlc",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.PL.stationSystem.reports.salseDetailsRpt2.rdlc",
+    "sha256": "f0566eb081688759d81de8af132257214f9eda9fc72e66d390afe1f41d2cffbf"
+  },
+  {
+    "file": "amanat-incoming.rdlc",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.PL.stationSystem.reports.salseDetailsRpt3.rdlc",
+    "sha256": "134e9ea964c5ed83dc00545ce92fd67015f5547f3965b1c77ce425ac9adb2e8a"
+  },
+  {
+    "file": "amanat-spending.rdlc",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.PL.stationSystem.reports.salseDetailsRpt4.rdlc",
+    "sha256": "722058e76642c3680f12041c6da7cbd21834730fc00b6f8725672f2cd0ab3f70"
+  },
+  {
+    "file": "tank-summary.rdlc",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.Reports.TankQuantitySummary.rdlc",
+    "sha256": "c73dc228f26d350abe9669b8ba796ac5e56124f5e5e61f3f3046b00baa883274"
+  },
+  {
+    "file": "tank-totals.rdlc",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.Reports.TankQuantityTotals.rdlc",
+    "sha256": "cf232e29d2288d0a412d2eed672b30cc10d7c422c57e7a0de8a1a07bd45f576a"
+  },
+  {
+    "file": "tank-details.rdlc",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System.Reports.TankQuantityDetails.rdlc",
+    "sha256": "afe3b18a678aabf3c7036e581273071be30ba80cd1327b041fb5efda087a6c3e"
+  }
+]

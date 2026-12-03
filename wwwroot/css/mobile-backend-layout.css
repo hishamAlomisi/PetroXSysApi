@@ -1,0 +1,434 @@
+/* The workspace owns page scrolling on phones and small tablets. */
+@media screen and (max-width: 900px) {
+    .application .workspace {
+        min-height: 0;
+        overflow-x: hidden;
+        overflow-y: auto;
+        overscroll-behavior-y: contain;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: auto;
+        scrollbar-color: #7b93b8 #edf2fa;
+        scrollbar-gutter: stable;
+    }
+
+    .application .workspace > .screen:not([hidden]) {
+        display: flex;
+        flex: none;
+        flex-direction: column;
+        align-items: stretch;
+        box-sizing: border-box;
+        width: 100%;
+        height: auto !important;
+        min-height: 100%;
+        max-height: none;
+        gap: 10px;
+        padding: 10px 8px 14px;
+        padding-bottom: max(14px, env(safe-area-inset-bottom));
+        overflow: visible !important;
+    }
+
+    .application .workspace > .screen.receipt-records-screen > .grid-wrap {
+        flex: 0 1 auto;
+        min-height: 160px;
+        max-height: 56dvh;
+        overflow: auto;
+        overscroll-behavior: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .application .workspace .screen.daily-sales-screen .sales-editor:not([hidden]),
+    .application .workspace .screen.daily-sales-screen .sales-list:not([hidden]) {
+        flex: none !important;
+        min-height: 0;
+        overflow: visible !important;
+    }
+
+    .application .workspace .screen.daily-sales-screen .sales-list-body {
+        flex: 0 1 auto;
+        min-height: 160px;
+        max-height: 56dvh;
+        overflow: auto;
+        overscroll-behavior: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .application .workspace > .screen.backend-screen:not([hidden]) {
+        display: flex !important;
+        flex: none;
+        flex-direction: column;
+        align-items: stretch;
+        box-sizing: border-box;
+        width: 100%;
+        height: auto !important;
+        min-height: 100%;
+        max-height: none;
+        gap: 10px;
+        padding: 10px 8px 14px;
+        padding-bottom: max(14px, env(safe-area-inset-bottom));
+        overflow: visible !important;
+    }
+
+    .application .workspace > .screen.backend-screen.desktop-report:not([hidden]),
+    .application .workspace > .screen.backend-screen.financial-report:not([hidden]) {
+        display: flex !important;
+        grid-template: none;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: none;
+        overflow: visible !important;
+    }
+
+    .application .workspace > .screen.backend-screen > .records-header {
+        display: flex;
+        flex: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        width: 100%;
+        min-height: 0;
+        max-height: none !important;
+        overflow: visible !important;
+    }
+
+    .application .workspace > .screen.backend-screen > .records-header > .receipt-inline-host {
+        align-self: stretch;
+        width: 100%;
+        min-height: 0;
+        max-height: none !important;
+    }
+
+    .application .workspace .screen.backend-screen .backend-form {
+        display: block !important;
+        flex: none !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        overflow: visible !important;
+        padding: 12px;
+    }
+
+    .application .workspace .screen.backend-screen .backend-fields,
+    .application .workspace .screen.backend-screen .backend-array-row > .backend-fields,
+    .application .workspace .screen.backend-screen .currency-trade-fields {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-auto-flow: row;
+        align-items: stretch;
+        gap: 9px;
+        min-height: min-content !important;
+        max-height: none !important;
+        overflow: visible !important;
+    }
+
+    .application .workspace .screen.backend-screen .backend-fields > * {
+        grid-column: 1 / -1 !important;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .application .workspace .screen.backend-screen :is(.backend-fields, .currency-trade-fields, .backend-record-filters) > .web-field {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-template-rows: auto minmax(44px, auto) auto;
+        align-self: stretch;
+        width: 100% !important;
+        min-height: 0;
+        height: auto;
+    }
+
+    .application .workspace .screen.backend-screen :is(.backend-fields, .currency-trade-fields, .backend-record-filters) > .web-field > .web-field-label {
+        grid-column: 1;
+        grid-row: 1;
+        min-height: 34px;
+        justify-content: flex-start;
+        padding: 6px 10px;
+        border-left: 0;
+        border-bottom: var(--wf-border-width) var(--wf-border-style) var(--wf-border-color);
+        border-radius: 0;
+        text-align: right;
+    }
+
+    .application .workspace .screen.backend-screen :is(.backend-fields, .currency-trade-fields, .backend-record-filters) > .web-field > .web-field-editor {
+        grid-column: 1;
+        grid-row: 2;
+        width: 100%;
+        min-height: 44px;
+        padding: 7px 10px;
+        border-radius: 0 0 calc(var(--wf-border-radius) - var(--wf-border-width)) calc(var(--wf-border-radius) - var(--wf-border-width));
+    }
+
+    .application .workspace .screen.backend-screen :is(.backend-fields, .currency-trade-fields, .backend-record-filters) > .web-field > .web-field-editor :is(input, select, textarea) {
+        min-height: 44px;
+    }
+
+    .application .workspace .screen.backend-screen .backend-record-filters {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        justify-content: stretch;
+        gap: 8px;
+        padding: 6px 0;
+    }
+
+    .application .workspace .screen.backend-screen .backend-record-filters > .web-field {
+        width: 100%;
+        min-height: 44px;
+    }
+
+    .application .workspace .screen.backend-screen .backend-record-filters > .action-button {
+        width: 100%;
+    }
+
+    .application .workspace .screen.backend-screen .backend-record-filters > .action-button,
+    .application .workspace .screen.backend-screen .backend-form .backend-submit-row > .action-button,
+    .application .workspace .screen.backend-screen .backend-operations > button {
+        min-width: 0;
+        min-height: 44px;
+        white-space: normal;
+    }
+
+    .application .workspace .screen.backend-screen .backend-form .backend-submit-row > .action-button,
+    .application .workspace .screen.backend-screen .backend-operations > button {
+        flex: 1 1 135px;
+    }
+
+    .application .workspace .screen.backend-screen .receipt-screen-heading {
+        max-width: 100%;
+        line-height: 1.4;
+    }
+
+    .application .workspace .screen.backend-screen > .backend-results {
+        display: flex !important;
+        flex: none !important;
+        flex-direction: column;
+        width: 100%;
+        min-height: 0 !important;
+        max-height: none !important;
+        gap: 8px;
+        overflow: visible !important;
+    }
+
+    .application .workspace .screen.backend-screen .backend-results > .backend-table-wrap,
+    .application .workspace .screen.backend-screen .backend-results > .desktop-grid-scroll {
+        flex: 0 1 auto;
+        min-width: 0;
+        max-width: 100%;
+        max-height: 56dvh;
+        overflow: auto;
+        overscroll-behavior: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .application .workspace .screen.backend-screen .backend-results > .backend-result-block {
+        min-height: 0;
+        max-height: none;
+        overflow: visible;
+    }
+
+    .application .workspace .screen.backend-screen > .records-header > .records-page-controls {
+        position: static !important;
+        grid-column: auto;
+        align-self: flex-start;
+        width: max-content;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    /* Saved sizes still apply on desktop; mobile text stays within readable bounds. */
+    [data-web-appearance-applied] {
+        --wa-font-min: 14px;
+        --wa-font-max: 16px;
+    }
+
+    [data-web-appearance-applied] :is(input:not([type=checkbox], [type=radio]), select, textarea) {
+        --wa-font-min: 16px;
+        --wa-font-max: 16px;
+    }
+
+    [data-web-appearance-applied] :is(.screen-title, .receipt-screen-heading, .screen-frame-title, .dialog-title > h2, .wds-heading h2) {
+        --wa-font-min: 18px;
+        --wa-font-max: clamp(18px, 4.8vw, 22px);
+    }
+
+    .application .workspace .screen .records-header {
+        display: flex;
+        flex: none;
+        flex-direction: column;
+        align-items: stretch;
+        max-height: none;
+        gap: 8px;
+    }
+
+    .application .workspace .screen .records-header > .receipt-inline-host {
+        width: 100%;
+        max-height: none;
+    }
+
+    /* Unwind desktop flex constraints so forms contribute their full height. */
+    .application .workspace .screen :is(.sales-entry-body, .sales-invoice-details, .statement-layout, .statement-body) {
+        flex: none !important;
+        height: auto;
+        min-height: 0;
+        max-height: none;
+        overflow: visible !important;
+    }
+
+    .application .workspace .screen .sales-pumps {
+        flex: none;
+        min-height: 160px;
+        max-height: 56dvh;
+        overflow: auto;
+        overscroll-behavior: auto;
+    }
+
+    .application .workspace .statement-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .application .workspace .statement-layout > .statement-tree,
+    .application .workspace .statement-layout > .statement-tree.mobile-expanded {
+        position: static;
+        flex: none;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+    }
+
+    .application .workspace .statement-tree > .tree-mobile-toggle {
+        display: flex;
+        width: 100%;
+        min-height: 44px;
+        writing-mode: horizontal-tb;
+        justify-content: space-between;
+        padding: 8px 12px;
+    }
+
+    .statement-tree:not(.mobile-expanded) > :is(select, .account-tree) {
+        display: none;
+    }
+
+    .statement-tree.mobile-expanded > .account-tree {
+        display: flex;
+        max-height: 52dvh;
+    }
+
+    .application .workspace .statement-controls :is(.statement-single, .statement-all) {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 6px;
+    }
+
+    .statement-controls .statement-options-period {
+        min-width: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .statement-controls .statement-options-period .report-options-row {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        gap: 6px;
+    }
+
+    .statement-controls .statement-options-period > .report-date-period {
+        margin-inline: 0;
+    }
+
+    .application .workspace .statement-body > .grid-wrap {
+        flex: none;
+        min-height: 160px;
+        max-height: 56dvh;
+        overflow: auto;
+        overscroll-behavior: auto;
+    }
+
+    .application .web-checkbox {
+        align-self: stretch;
+        align-items: flex-start;
+        min-width: 0;
+        max-width: 100%;
+        width: 100%;
+        white-space: normal;
+        line-height: 1.5;
+    }
+
+    .application .web-checkbox > span {
+        min-width: 0;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .application .web-checkbox > input {
+        margin-top: 3px;
+    }
+
+    /* Give the title its own row rather than squeezing it beside the tabs. */
+    .screen-frame-title.frame-tab-header {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        padding: 0 !important;
+    }
+
+    .frame-tab-header > .frame-title-text {
+        grid-row: 1;
+        padding: 8px 38px 8px 10px;
+        min-height: 44px;
+        line-height: 1.4;
+        overflow-wrap: normal;
+    }
+
+    .frame-tab-header > .screen-fold-toggle {
+        top: 22px;
+    }
+
+    .frame-tab-header > .frame-title-tabs {
+        grid-row: 2;
+        width: 100%;
+        max-width: 100%;
+        flex-wrap: wrap;
+        overflow: visible;
+    }
+
+    .frame-tab-header > .frame-title-tabs > .frame-title-tab {
+        flex: 1 1 auto;
+        width: auto;
+        min-height: 38px;
+        padding: 6px 8px;
+        font-size: 14px;
+        white-space: normal;
+    }
+
+    .application .workspace :is(.action-row, .receipt-inline-buttons) > .action-button {
+        min-width: 0;
+        white-space: normal;
+    }
+
+    /* A range can stack its two dates without fixed columns escaping the frame. */
+    .report-date-period {
+        width: calc(100% - 2px);
+        max-width: calc(100% - 2px);
+    }
+
+    .report-date-compound {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .report-date-compound > .report-date-end:not([hidden]) {
+        grid-column: 1 / -1;
+        border-top: var(--web-field-border-width, 1px) solid var(--web-field-border-color, #547be9);
+    }
+
+    .report-date-end::before {
+        display: none;
+    }
+
+    .report-date-compound .web-field-editor {
+        padding-inline: 4px;
+    }
+
+    .application .workspace :is(.grid-wrap, .backend-table-wrap, .desktop-grid-scroll, .sales-list-body) {
+        overscroll-behavior: auto;
+    }
+}

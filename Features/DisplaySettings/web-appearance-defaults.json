@@ -1,0 +1,345 @@
+{
+  "input": {
+    "font": {
+      "family": "Tajawal",
+      "size": 12,
+      "color": "#090f59",
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "strike": false
+    },
+    "background": "#ffffff",
+    "showIcon": true,
+    "iconSize": 20,
+    "padding": {
+      "top": 5,
+      "right": 12,
+      "bottom": 5,
+      "left": 12
+    },
+    "margin": {
+      "top": 1,
+      "right": 1,
+      "bottom": 1,
+      "left": 1
+    },
+    "border": {
+      "color": "#547be9",
+      "style": "solid",
+      "width": 1
+    },
+    "radius": 6,
+    "height": 28,
+    "labelFont": {
+      "family": "Tajawal",
+      "size": 13,
+      "color": "#090f59",
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "strike": false
+    },
+    "labelBackground": "#d4e5ff"
+  },
+  "notes": {
+    "font": {
+      "family": "Tajawal",
+      "size": 12,
+      "color": "#090f59",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike": false
+    },
+    "background": "#ffffff",
+    "showIcon": true,
+    "iconSize": 20,
+    "padding": {
+      "top": 8,
+      "right": 12,
+      "bottom": 8,
+      "left": 12
+    },
+    "margin": {
+      "top": 1,
+      "right": 1,
+      "bottom": 1,
+      "left": 1
+    },
+    "border": {
+      "color": "#547be9",
+      "style": "solid",
+      "width": 1
+    },
+    "radius": 6,
+    "height": 75,
+    "labelFont": {
+      "family": "Tajawal",
+      "size": 13,
+      "color": "#090f59",
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "strike": false
+    },
+    "labelBackground": "#d4e5ff",
+    "labelAlignment": "top"
+  },
+  "saveButton": {
+    "font": {
+      "family": "Tajawal",
+      "size": 15,
+      "color": "#ffffff",
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "strike": false
+    },
+    "background": "#008b93",
+    "showIcon": true,
+    "iconSize": 25,
+    "padding": {
+      "top": 8,
+      "right": 15,
+      "bottom": 8,
+      "left": 15
+    },
+    "margin": {
+      "top": 1,
+      "right": 1,
+      "bottom": 0,
+      "left": 0
+    },
+    "border": {
+      "color": "#008b93",
+      "style": "solid",
+      "width": 1
+    },
+    "radius": 10,
+    "height": 25
+  },
+  "otherButton": {
+    "font": {
+      "family": "Tajawal",
+      "size": 15,
+      "color": "#090f59",
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "strike": false
+    },
+    "background": "#ffffff",
+    "showIcon": true,
+    "iconSize": 25,
+    "padding": {
+      "top": 8,
+      "right": 15,
+      "bottom": 8,
+      "left": 15
+    },
+    "margin": {
+      "top": 1,
+      "right": 1,
+      "bottom": 0,
+      "left": 0
+    },
+    "border": {
+      "color": "#87b3ff",
+      "style": "solid",
+      "width": 1
+    },
+    "radius": 10,
+    "height": 30
+  },
+  "gridHeader": {
+    "font": {
+      "family": "Tajawal",
+      "size": 14,
+      "color": "#090f59",
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "strike": false
+    },
+    "background": "#d4e5ff",
+    "showIcon": true,
+    "iconSize": 26,
+    "padding": {
+      "top": 5,
+      "right": 10,
+      "bottom": 5,
+      "left": 10
+    },
+    "margin": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "border": {
+      "color": "#b7cbed",
+      "style": "solid",
+      "width": 1
+    },
+    "radius": 0,
+    "height": 30
+  },
+  "gridRow": {
+    "font": {
+      "family": "Tajawal",
+      "size": 13,
+      "color": "#090f59",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike": false
+    },
+    "background": "#ffffff",
+    "showIcon": true,
+    "iconSize": 26,
+    "padding": {
+      "top": 5,
+      "right": 7,
+      "bottom": 5,
+      "left": 5
+    },
+    "margin": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "border": {
+      "color": "#dce6f5",
+      "style": "solid",
+      "width": 1
+    },
+    "radius": 0,
+    "height": 30
+  },
+  "screenTitle": {
+    "font": {
+      "family": "Tajawal",
+      "size": 24,
+      "color": "#090f59",
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "strike": false
+    },
+    "background": "#d4e5ff",
+    "showIcon": true,
+    "iconSize": 26,
+    "padding": {
+      "top": 8,
+      "right": 12,
+      "bottom": 8,
+      "left": 12
+    },
+    "margin": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "border": {
+      "color": "#ffffff",
+      "style": "solid",
+      "width": 1
+    },
+    "radius": 5,
+    "height": 40
+  },
+  "checkbox": {
+    "font": {
+      "family": "Tajawal",
+      "size": 16,
+      "color": "#090f59",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike": false
+    },
+    "accent": "#008b93",
+    "size": 18,
+    "margin": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "padding": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    }
+  },
+  "otherElements": {
+    "font": {
+      "family": "Tajawal",
+      "size": 12,
+      "color": "#090f59",
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "strike": false
+    },
+    "background": "#ffffff",
+    "showIcon": true,
+    "iconSize": 26,
+    "padding": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "margin": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "border": {
+      "color": "#b7cbed",
+      "style": "none",
+      "width": 1
+    },
+    "radius": 0,
+    "height": 24
+  },
+  "mainHeader": {
+    "font": {
+      "family": "Tajawal",
+      "size": 14,
+      "color": "#ffffff",
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "strike": false
+    },
+    "background": "#051f49",
+    "showIcon": true,
+    "iconSize": 30,
+    "padding": {
+      "top": 6,
+      "right": 9,
+      "bottom": 6,
+      "left": 8
+    },
+    "margin": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "border": {
+      "color": "#283e62",
+      "style": "none",
+      "width": 0
+    },
+    "radius": 0,
+    "height": 86
+  }
+}

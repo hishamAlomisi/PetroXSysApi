@@ -1,0 +1,410 @@
+[
+  {
+    "id": "toolStripMenuItem3",
+    "text": "ملف",
+    "children": [
+      {
+        "id": "tS_new",
+        "text": "قاعدة بيانات جديدة"
+      },
+      {
+        "id": "tS_open",
+        "text": "الاتصال بقاعدة البيانات"
+      },
+      {
+        "id": "tS_Backup",
+        "text": "نسخ احتياطي للبيانات"
+      },
+      {
+        "id": "tS_restor",
+        "text": "استعادة نسخة احتياطية"
+      },
+      {
+        "id": "ts_Db",
+        "text": "قاعدة البيانات الحالية"
+      },
+      {
+        "id": "serverType",
+        "text": "استخدام كجهاز رئيسي -جهاز فرعي"
+      },
+      {
+        "id": "تستToolStripMenuItem",
+        "text": "تست"
+      }
+    ]
+  },
+  {
+    "id": "ts5",
+    "text": "إدارة الحسابات",
+    "children": [
+      {
+        "id": "دليلالحساباتToolStripMenuItem",
+        "text": "دليل الحسابات",
+        "icon": "submenu-resource-my_profile"
+      },
+      {
+        "id": "toolStripMenuItem15",
+        "text": "معلومات الحسابات"
+      },
+      {
+        "id": "accountNotificationsToolStripMenuItem",
+        "text": "إشعارات الحسابات",
+        "icon": "submenu-account-notifications"
+      },
+      {
+        "id": "toolStripMenuItem16",
+        "text": "مطابقة الارصدة"
+      },
+      {
+        "id": "toolStripMenuItem17",
+        "text": "تسقيف الحسابات"
+      },
+      {
+        "id": "toolStripMenuItem5",
+        "text": "استثاء الحسابات المحمية بمجموعات"
+      },
+      {
+        "id": "مجموعاتالحساباتToolStripMenuItem",
+        "text": "مجموعات الحسابات"
+      },
+      {
+        "id": "دليلالصناديقToolStripMenuItem",
+        "text": "دليل الصناديق"
+      },
+      {
+        "id": "جردالصناديقToolStripMenuItem",
+        "text": "جرد الصناديق"
+      }
+    ]
+  },
+  {
+    "id": "المحطاتToolStripMenuItem",
+    "text": "نظام المحطات",
+    "children": [
+      {
+        "id": "شاشةالمبيعات3ToolStripMenuItem",
+        "text": "علميات البيع اليومية -ادخال سريع",
+        "icon": "submenu-resource-add1"
+      },
+      {
+        "id": "فاتورةمرتجعمبيعاتToolStripMenuItem",
+        "text": "فاتورة مرتجع مبيعات",
+        "icon": "submenu-resource-basket_put"
+      },
+      {
+        "id": "شاشةتسويةالمخزونToolStripMenuItem",
+        "text": "شاشة تسوية المخزون",
+        "icon": "submenu-resource-Database"
+      },
+      {
+        "id": "فاتورةشراءمشتقاتنفطيةToolStripMenuItem",
+        "text": "فاتورة شراء مشتقات نفطية",
+        "icon": "submenu-resource-guarantee"
+      },
+      {
+        "id": "فاتورةتوريدمشتقاتنفطيةToolStripMenuItem",
+        "text": "فاتورة توريد مشتقات نفطية"
+      },
+      {
+        "id": "فاتورةالمشترياتوالتوريدToolStripMenuItem",
+        "text": "فاتورة المشتريات"
+      },
+      {
+        "id": "اشعاراتتغييراسعاربيعالمشتقاتToolStripMenuItem",
+        "text": "اشعارات تغيير اسعار بيع المشتقات",
+        "icon": "submenu-resource-ic_repor"
+      },
+      {
+        "id": "رصيدافتتاحيمشتقاتنفطيةToolStripMenuItem",
+        "text": "رصيد افتتاحي مشتقات نفطية",
+        "icon": "submenu-resource-ic1"
+      },
+      {
+        "id": "العملياتاليوميةToolStripMenuItem",
+        "text": "عمليات البيع اليومية"
+      },
+      {
+        "id": "تهيئةنظامالمحطاتToolStripMenuItem",
+        "text": "تهيئة نظام المحطات",
+        "icon": "submenu-resource-ic_sett"
+      },
+      {
+        "id": "tanksSetupToolStripMenuItem",
+        "text": "تهئية الخزانات",
+        "icon": "submenu-resource-ic_sett"
+      },
+      {
+        "id": "tankTransferToolStripMenuItem",
+        "text": "تفريغ من خزان لآخر",
+        "icon": "submenu-resource-station_icon"
+      },
+      {
+        "id": "tankConsumptionStartToolStripMenuItem",
+        "text": "بدء الاستهلاك من خزان",
+        "icon": "submenu-resource-station_icon"
+      }
+    ]
+  },
+  {
+    "id": "الأماناتToolStripMenuItem",
+    "text": "الأمانات",
+    "children": [
+      {
+        "id": "اضافةكميةاماناتجديدةToolStripMenuItem",
+        "text": "اضافة كمية امانات جديدة",
+        "icon": "submenu-resource-add1"
+      },
+      {
+        "id": "صرفكميةمنالاماناتToolStripMenuItem",
+        "text": "صرف كمية من الامانات"
+      },
+      {
+        "id": "تقاريرالاماناتToolStripMenuItem",
+        "text": "تقارير الامانات"
+      }
+    ]
+  },
+  {
+    "id": "تقاريرالمحطةToolStripMenuItem",
+    "text": "تقارير المحطات",
+    "children": [
+      {
+        "id": "تقريرحركةالمبيعاتToolStripMenuItem",
+        "text": "تقرير حركة المبيعات",
+        "icon": "submenu-resource-ic_reporting2"
+      },
+      {
+        "id": "تقريرحركةالمشترياتToolStripMenuItem",
+        "text": "تقرير حركة المشتريات",
+        "icon": "submenu-resource-ic_reporting3"
+      },
+      {
+        "id": "تقريرعامالحركةاليوميةToolStripMenuItem",
+        "text": "تقرير عام الحركة اليومية",
+        "icon": "submenu-resource-my_invoices"
+      },
+      {
+        "id": "تقريرالمخزونToolStripMenuItem",
+        "text": "تقرير المخزون",
+        "icon": "submenu-resource-product_sales_report"
+      },
+      {
+        "id": "تقريراجوروتكاليفشراءالمشتقاتToolStripMenuItem",
+        "text": "تقرير اجور وتكاليف شراء المشتقات",
+        "icon": "submenu-resource-station_icon"
+      },
+      {
+        "id": "tankQuantityReportToolStripMenuItem",
+        "text": "تقرير كميات الخزانات",
+        "icon": "submenu-resource-ic_reporting2"
+      }
+    ]
+  },
+  {
+    "id": "ts3",
+    "text": "بيع وشراء العملات",
+    "children": [
+      {
+        "id": "شراءالعملاتToolStripMenuItem",
+        "text": "شراء العملات"
+      },
+      {
+        "id": "بيعالعملاتToolStripMenuItem",
+        "text": "بيع العملات"
+      },
+      {
+        "id": "تقاريرالبيعوالشراءToolStripMenuItem",
+        "text": "تقارير البيع والشراء"
+      },
+      {
+        "id": "دليلالعملاتToolStripMenuItem",
+        "text": "دليل العملات"
+      }
+    ]
+  },
+  {
+    "id": "ts2",
+    "text": "السندات",
+    "children": [
+      {
+        "id": "سندقبضعملاءToolStripMenuItem",
+        "text": "سند قبض عملاء",
+        "icon": "submenu-resource-my_invoices"
+      },
+      {
+        "id": "سندصرفعملاءToolStripMenuItem",
+        "text": "سند صرف عملاء",
+        "icon": "submenu-resource-my_reports"
+      },
+      {
+        "id": "القيودالبسيطةToolStripMenuItem",
+        "text": "القيود البسيطة"
+      },
+      {
+        "id": "القيودالمزدوجةToolStripMenuItem",
+        "text": "القيود المزدوجة"
+      },
+      {
+        "id": "رصيدافتتاحيToolStripMenuItem",
+        "text": "رصيد افتتاحي"
+      }
+    ]
+  },
+  {
+    "id": "ts6",
+    "text": "تقارير دورية",
+    "children": [
+      {
+        "id": "كشفحسابToolStripMenuItem",
+        "text": "تقرير كشف حساب",
+        "icon": "submenu-resource-Properties_24x24"
+      },
+      {
+        "id": "نقديةالصندوقToolStripMenuItem",
+        "text": "نقدية الصناديق"
+      },
+      {
+        "id": "تقريردفترالاستاذالعامToolStripMenuItem",
+        "text": "تقرير دفتر الاستاذ العام"
+      },
+      {
+        "id": "تقريرالأرصدةالشهريةللحساباتToolStripMenuItem",
+        "text": "تقرير الأرصدة الشهرية للحسابات"
+      },
+      {
+        "id": "toolStripMenuItem2",
+        "text": "محفوظات العمليات"
+      },
+      {
+        "id": "تقريركشفحسابتجميعحسبالفروعToolStripMenuItem",
+        "text": "تقرير كشف حساب تجميع حسب الفروع"
+      },
+      {
+        "id": "تقريرفوارقصرفالعملاتToolStripMenuItem",
+        "text": "تقرير حسابات الفوارق"
+      }
+    ]
+  },
+  {
+    "id": "ts7",
+    "text": "تقارير مالية",
+    "children": [
+      {
+        "id": "ميزانالمراجعةToolStripMenuItem",
+        "text": "ميزان المراجعة"
+      },
+      {
+        "id": "قيودالاقفالToolStripMenuItem",
+        "text": "حساب الأرباح والخسائر",
+        "icon": "submenu-resource-guarantee"
+      },
+      {
+        "id": "قائمةالمركزالماليToolStripMenuItem",
+        "text": "قائمة المركز المالي"
+      },
+      {
+        "id": "فوارقصرفالعملاتToolStripMenuItem",
+        "text": "فوارق صرف العملات"
+      },
+      {
+        "id": "قيودالإقفالToolStripMenuItem",
+        "text": "قيود الإقفال"
+      },
+      {
+        "id": "مخططالاحصائياتلحركةالحساباتToolStripMenuItem",
+        "text": "مخطط الاحصائيات لحركة الحسابات"
+      }
+    ]
+  },
+  {
+    "id": "ts8",
+    "text": "الحماية",
+    "children": [
+      {
+        "id": "ادارةالفروعToolStripMenuItem",
+        "text": "ادارة الفروع"
+      },
+      {
+        "id": "دليلمجموعاتالمستخدمينToolStripMenuItem",
+        "text": "ادارة مجموعات المستخدمين"
+      },
+      {
+        "id": "دليلالمستخدمينToolStripMenuItem",
+        "text": "ادارة المستخدمين"
+      },
+      {
+        "id": "الصلاحياتToolStripMenuItem",
+        "text": "ادارة الصلاحيات"
+      },
+      {
+        "id": "تغييركلمةالمرورToolStripMenuItem",
+        "text": "تغيير كلمة المرور"
+      },
+      {
+        "id": "تسجيلالخروجToolStripMenuItem",
+        "text": "تسجيل الخروج",
+        "icon": "submenu-resource-Danger"
+      }
+    ]
+  },
+  {
+    "id": "ts9",
+    "text": "تهيئة",
+    "children": [
+      {
+        "id": "basicSystemSettingsToolStripMenuItem",
+        "text": "التهيئة الأساسية للنظام",
+        "icon": "submenu-resource-my_profile"
+      },
+      {
+        "id": "displaySettingsToolStripMenuItem",
+        "text": "إعدادات العرض",
+        "icon": "submenu-resource-ic_sett"
+      },
+      {
+        "id": "الاعداداتToolStripMenuItem",
+        "text": "الاعدادات"
+      },
+      {
+        "id": "اعداداتالفروعToolStripMenuItem",
+        "text": "اعدادات الفروع"
+      },
+      {
+        "id": "تحديثالبياناتToolStripMenuItem",
+        "text": "تحديث البيانات"
+      },
+      {
+        "id": "sQLQUERYToolStripMenuItem",
+        "text": "SQL QUERY"
+      },
+      {
+        "id": "dashboardItemsToolStripMenuItem",
+        "text": "تهيئة عناصر الإحصائية",
+        "icon": "submenu-resource-ic_sett"
+      },
+      {
+        "id": "dashboardPermissionsToolStripMenuItem",
+        "text": "صلاحيات الإحصائية",
+        "icon": "submenu-resource-my_profile"
+      }
+    ]
+  },
+  {
+    "id": "toolStripMenuItem4",
+    "text": "أخرى",
+    "children": [
+      {
+        "id": "toolStripMenuItem20",
+        "text": "دليل الموظفين"
+      },
+      {
+        "id": "معلوماتشخصيةToolStripMenuItem",
+        "text": "معلومات شخصية"
+      },
+      {
+        "id": "قفلالعملياتToolStripMenuItem",
+        "text": "قفل العمليات"
+      }
+    ]
+  }
+]

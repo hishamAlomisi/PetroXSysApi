@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PetroX — إعداد اتصال API</title><link rel="stylesheet" href="/connection-assets/setup.css"><script src="/connection-assets/setup.js" defer></script></head>
+<body data-setup-key="__SETUP_KEY__">
+<main class="setup-card">
+  <header><div class="brand">Petro<span>X</span></div><div><h1>إعداد اتصال قاعدة البيانات للـAPI</h1><p>اضبط الاتصال مرة واحدة على جهاز الخادم. يبدأ استخدامه مباشرة بعد الحفظ.</p></div></header>
+  <div id="current-status" class="status" role="status">جارٍ قراءة حالة الاتصال…</div>
+  <form id="connection-form">
+    <div class="field wide"><label for="mode">نوع الاتصال</label><select id="mode" name="mode"><option value="sql">سيرفر قاعدة بيانات</option><option value="remote">اتصال بعيد / عنوان مزود API</option></select></div>
+    <section id="sql-fields" class="fields">
+      <div class="field"><label for="databaseSystem">نظام قواعد البيانات</label><select id="databaseSystem" name="databaseSystem"><option value="SqlServer">Microsoft SQL Server (يشمل 2008 R2)</option></select></div>
+      <div class="field"><label for="server">اسم السيرفر</label><input id="server" name="server" autocomplete="off" dir="ltr" placeholder="SERVER\INSTANCE أو 192.168.1.10,1433"></div>
+      <div class="field"><label for="authentication">موثوقية الاتصال</label><select id="authentication" name="authentication"><option value="windows">موثوقية نظام التشغيل</option><option value="sql">موثوقية المستخدم</option></select></div>
+      <div class="field"><label for="database">اسم قاعدة البيانات</label><input id="database" name="database" autocomplete="off" dir="ltr"></div>
+      <div class="field sql-credentials" hidden><label for="sql-username">اسم المستخدم</label><input id="sql-username" autocomplete="username" dir="ltr"></div>
+      <div class="field sql-credentials" hidden><label for="sql-password">كلمة المرور</label><input id="sql-password" type="password" autocomplete="new-password" dir="ltr"></div>
+      <label class="checkbox wide"><input id="encrypt" type="checkbox"> اتصال مشفّر (يتطلب شهادة SQL Server موثوقة)</label>
+      <p class="hint wide">موثوقية نظام التشغيل تستخدم حساب Windows الذي يشغّل الـAPI. يدعم هذا الإصدار SQL Server؛ الأنظمة الأخرى تحتاج مزود API متوافقاً. إنشاء قاعدة جديدة يجهّز قاعدة فارغة، وتحتاج إلى جداول PetroX الأساسية.</p>
+    </section>
+    <section id="remote-fields" class="fields" hidden>
+      <div class="field wide"><label for="url">عنوان المزود مع المنفذ</label><input id="url" name="url" type="url" dir="ltr" placeholder="http://192.168.1.10:5088" autocomplete="url"></div>
+      <div class="field"><label for="remote-username">اسم مستخدم المزود (اختياري)</label><input id="remote-username" autocomplete="username" dir="ltr"></div>
+      <div class="field"><label for="remote-password">كلمة مرور المزود (اختيارية)</label><input id="remote-password" type="password" autocomplete="new-password" dir="ltr"></div>
+      <p class="hint wide">أدخل عنوان خادم PetroX API الآخر. بيانات المزود الاختيارية تخص HTTP Basic؛ تسجيل دخول مستخدم PetroX يظهر بعد حفظ الاتصال.</p>
+    </section>
+    <p class="hint wide">عند تشغيل API، يفحص التحديثات ويطبق غير المنفذ منها تلقائياً إذا كان اتصال SQL صالحاً. يمكنك فحص قائمة التحديثات هنا ومراجعتها قبل تنفيذها يدوياً.</p>
+    <div class="actions"><button id="create-database" type="button" class="secondary">＋ إنشاء قاعدة بيانات جديدة</button><button id="test-connection" type="button" class="secondary">◉ فحص الاتصال</button><button id="review-migrations" type="button" class="secondary" hidden>فحص تحديثات قاعدة البيانات</button><button id="apply-migrations" type="button" hidden>تنفيذ التحديثات المعلّقة</button><button id="save-connection" type="submit">▣ حفظ الاتصال</button></div>
+  </form>
+  <div id="result" class="result" role="status" aria-live="polite" hidden></div>
+  <footer>تُحفظ بيانات الاتصال مشفّرة لحساب تشغيل الخادم. هذه الشاشة متاحة من جهاز الخادم فقط.</footer>
+</main>
+</body></html>

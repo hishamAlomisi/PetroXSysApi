@@ -1,0 +1,166 @@
+{
+  "reason": "Original Amanat print used obsolete sales column counts and sales-label templates. Corrected variants use named fields for all current query columns.",
+  "layoutSource": "Station_System.Reports.TankQuantityDetails.rdlc",
+  "schemas": [
+    [
+      [
+        "AccountName",
+        "حساب الأمانات"
+      ],
+      [
+        "MaterialName",
+        "المادة"
+      ],
+      [
+        "Balance",
+        "الكمية المتبقية"
+      ],
+      [
+        "Unit",
+        "الوحدة"
+      ]
+    ],
+    [
+      [
+        "AccountName",
+        "حساب الأمانات"
+      ],
+      [
+        "MaterialName",
+        "المادة"
+      ],
+      [
+        "Incoming",
+        "الوارد"
+      ],
+      [
+        "Outgoing",
+        "المنصرف"
+      ],
+      [
+        "Balance",
+        "الكمية المتبقية"
+      ],
+      [
+        "Unit",
+        "الوحدة"
+      ]
+    ],
+    [
+      [
+        "Id",
+        "الرقم"
+      ],
+      [
+        "AccountName",
+        "حساب الأمانات"
+      ],
+      [
+        "MaterialName",
+        "المادة"
+      ],
+      [
+        "Quantity",
+        "الكمية الواردة"
+      ],
+      [
+        "InterestRate",
+        "نسبة الفائدة"
+      ],
+      [
+        "InterestQuantity",
+        "كمية الفائدة"
+      ],
+      [
+        "Unit",
+        "الوحدة"
+      ],
+      [
+        "Date",
+        "التاريخ"
+      ],
+      [
+        "Notes",
+        "ملاحظات"
+      ],
+      [
+        "UserName",
+        "المستخدم"
+      ],
+      [
+        "EnteredAt",
+        "وقت الإدخال"
+      ]
+    ],
+    [
+      [
+        "Id",
+        "الرقم"
+      ],
+      [
+        "AccountName",
+        "حساب الأمانات"
+      ],
+      [
+        "PumpName",
+        "المضخة"
+      ],
+      [
+        "WorkerName",
+        "العامل"
+      ],
+      [
+        "MaterialName",
+        "المادة"
+      ],
+      [
+        "Quantity",
+        "الكمية"
+      ],
+      [
+        "Unit",
+        "الوحدة"
+      ],
+      [
+        "TargetName",
+        "الجهة"
+      ],
+      [
+        "CarType",
+        "نوع المركبة"
+      ],
+      [
+        "CarNumber",
+        "رقم المركبة"
+      ],
+      [
+        "DriverName",
+        "السائق"
+      ],
+      [
+        "DriverPhone",
+        "تلفون السائق"
+      ],
+      [
+        "SpendNumber",
+        "رقم أمر الصرف"
+      ],
+      [
+        "Date",
+        "التاريخ"
+      ],
+      [
+        "Notes",
+        "ملاحظات"
+      ],
+      [
+        "UserName",
+        "المستخدم"
+      ],
+      [
+        "EnteredAt",
+        "وقت الإدخال"
+      ]
+    ]
+  ]
+}

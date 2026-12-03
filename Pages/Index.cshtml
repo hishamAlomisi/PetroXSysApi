@@ -1,0 +1,110 @@
+@page
+@{
+    Layout = null;
+    Response.Headers["Cache-Control"] = "no-store";
+    Response.Headers["X-Content-Type-Options"] = "nosniff";
+    Response.Headers["Content-Security-Policy"] = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'";
+}
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b2037" />
+    <title>PetroX | نظام إدارة المحطات</title>
+    <link rel="icon" href="/assets/logo.png" />
+    <link rel="stylesheet" href="/css/petrox.css" asp-append-version="true" />
+    <link rel="stylesheet" href="/css/web-fields.css" asp-append-version="true" />
+    <link rel="stylesheet" href="/css/web-display-settings.css" asp-append-version="true" />
+    <link rel="stylesheet" href="/css/receipt-compact.css" asp-append-version="true" />
+    <link rel="stylesheet" href="/css/web-appearance-policy.css" asp-append-version="true" />
+    <link rel="stylesheet" href="/css/top-navigation.css" asp-append-version="true" />
+    <link rel="stylesheet" href="/css/backend-screen-parity.css" asp-append-version="true" />
+    <link rel="stylesheet" href="/css/dashboard.css" asp-append-version="true" />
+    <link rel="stylesheet" href="/css/mobile-backend-layout.css" asp-append-version="true" />
+</head>
+<body>
+<section id="login-screen" class="login-screen">
+    <main class="login-card">
+        <img src="/assets/login-logo.png" class="login-logo" alt="PetroX" />
+        <h1>تسجيل الدخول</h1>
+        <p class="login-description">الدخول إلى لوحة تحكم النظام</p>
+        <form id="login-form">
+            <label class="login-field-label" for="user-name">اسم المستخدم أو رقمه</label>
+            <input id="user-name" name="userName" placeholder="اسم المستخدم أو رقم المستخدم" autocomplete="username" required maxlength="50" autofocus />
+            <label class="login-field-label" for="password">كلمة المرور</label>
+            <input id="password" name="password" placeholder="كلمة المرور" type="password" autocomplete="current-password" maxlength="512" />
+            <div id="initial-password" hidden>
+                <p>يتطلب هذا الحساب تعيين كلمة مرور جديدة.</p>
+                <label for="new-password">كلمة المرور الجديدة</label>
+                <input id="new-password" type="password" autocomplete="new-password" maxlength="512" />
+                <label for="confirm-password">تأكيد كلمة المرور</label>
+                <input id="confirm-password" type="password" autocomplete="new-password" maxlength="512" />
+            </div>
+            <label class="remember-user"><input type="checkbox" id="remember-user" /> تذكرني</label>
+            <p id="login-error" role="alert" class="form-error" hidden></p>
+            <button id="login-button" type="submit" class="login-button">تسجيل الدخول</button>
+        </form>
+        <a href="/connection/setup" class="connection-link">إعداد اتصال الخادم</a>
+    </main>
+</section>
+<div id="application" class="application top-navigation" hidden>
+    <button id="sidebar-backdrop" class="top-menu-backdrop" aria-label="إغلاق القائمة الجانبية" hidden></button>
+    <header class="petrox-header">
+        <div class="brand top-brand"><img src="/assets/header-logo.png" alt="PetroX" /></div>
+        <button id="mobile-nav-toggle" class="mobile-nav-toggle" aria-label="فتح القائمة الجانبية" aria-controls="main-menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg></button>
+        <nav id="main-menu" class="main-menu desktop-menubar" aria-label="القوائم الرئيسية"></nav>
+        <div class="header-tools">
+            <div class="screen-search">
+                <input id="screen-search" placeholder="البحث عن شاشة ..." aria-label="البحث عن شاشة" autocomplete="off" aria-controls="search-results" />
+                <img src="/assets/icons/search.png" alt="" />
+                <div id="search-results" class="search-results" hidden></div>
+            </div>
+            <div class="header-clock"><time id="header-time"></time><time id="header-date"></time></div>
+        </div>
+    </header>
+    <span id="workspace-title" class="top-workspace-title visually-hidden">الرئيسية</span>
+    <nav id="quick-menu" class="quick-menu desktop-quick-toolbar" aria-label="الشاشات السريعة" hidden></nav>
+    <div id="pending-operation" class="pending-operation" role="alert" hidden><span id="pending-text">هناك عملية لم يصل تأكيدها. تحقق من نتيجتها قبل بدء عملية جديدة.</span><button id="recover-operation" class="action-button">التحقق من نتيجة العملية</button></div>
+    <div id="tabs" class="workspace-tabs" role="tablist" aria-label="الشاشات المفتوحة"></div>
+    <main id="workspace" class="workspace"></main>
+    <footer class="status-bar">
+        <span id="status-user"></span><span id="status-group"></span><span id="status-fund"></span><span id="status-connection">متصل بخادم PetroX</span>
+        <div class="footer-notifications">
+            <button id="notifications-button" class="notification-button" aria-label="الإشعارات" aria-expanded="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M9 20h6" /></svg>
+                <span id="notification-count" hidden>0</span>
+            </button>
+            <div id="notifications" class="notifications" hidden><strong>الإشعارات</strong><div id="notification-list">لا توجد إشعارات جديدة.</div></div>
+        </div>
+        <button id="logout-button">تسجيل الخروج</button>
+    </footer>
+</div>
+<div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+<dialog id="voucher-dialog" class="voucher-dialog" aria-labelledby="voucher-title">
+    <form id="voucher-form">
+        <div class="dialog-title"><h2 id="voucher-title"></h2><button type="button" data-close-voucher class="icon-button" aria-label="إغلاق"><img src="/assets/icons/close.png" alt="" /></button></div>
+        <div id="voucher-fields" class="voucher-fields"></div>
+        <p id="voucher-error" class="form-error" role="alert" hidden></p>
+        <div class="dialog-actions"><button id="voucher-save" type="submit" class="action-button primary"><img src="/assets/icons/save.png" alt="" />حفظ</button><button type="button" data-close-voucher class="action-button"><img src="/assets/icons/close.png" alt="" />إلغاء</button></div>
+    </form>
+</dialog>
+<dialog id="confirm-dialog" class="confirm-dialog" aria-labelledby="confirm-title">
+    <h2 id="confirm-title">تأكيد العملية</h2><p id="confirm-message"></p>
+    <div class="dialog-actions"><button id="confirm-yes" class="action-button primary">نعم، متابعة</button><button id="confirm-no" class="action-button">إلغاء</button></div>
+</dialog>
+<dialog id="print-dialog" class="print-dialog" aria-labelledby="print-title">
+    <div class="dialog-title"><h2 id="print-title">معاينة الطباعة</h2><div class="dialog-actions"><a id="pdf-download" class="action-button" download>تنزيل PDF</a><button id="pdf-print" class="action-button">طباعة</button><button id="pdf-close" class="action-button">إغلاق</button></div></div>
+    <div id="pdf-pages" class="pdf-pages" role="document" aria-label="صفحات المستند للطباعة"></div>
+</dialog>
+<script src="/js/account-controls.js" asp-append-version="true" defer></script>
+<script src="/js/web-fields.js" asp-append-version="true" defer></script>
+<script src="/js/web-display-settings.js" asp-append-version="true" defer></script>
+<script src="/js/pending-operations.js" asp-append-version="true" defer></script>
+<script src="/js/daily-sales.js" asp-append-version="true" defer></script>
+<script src="/js/backend-menu-map.js" asp-append-version="true" defer></script>
+<script src="/js/backend-workbench.js" asp-append-version="true" defer></script>
+<script src="/js/dashboard.js" asp-append-version="true" defer></script>
+<script src="/js/petrox.js" asp-append-version="true" defer></script>
+</body>
+</html>

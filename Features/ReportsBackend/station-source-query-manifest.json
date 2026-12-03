@@ -1,0 +1,32 @@
+[
+  {
+    "form": "frmReports",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System\\PL\\frmReports.cs",
+    "queries": 6,
+    "parameterizedInputs": " AND (@fromDate IS NULL OR en.thedate>=@fromDate) AND en.thedate<@endDate AND (@storageId=0 OR EXISTS(SELECT 1 FROM dbo.tblMaterials m WHERE m.ID=tblStation_DailySalse.materialID AND m.storageID=@storageId)) AND (@materialId=0 OR tblStation_DailySalse.materialID=@materialId) AND (@pumpId=0 OR tblStation_DailySalse.pumpID=@pumpId) AND (@workerId=0 OR tblStation_DailySalse.workerID=@workerId) AND (@timeId=0 OR tblStation_Entries.thetimeID=@timeId) AND NOT EXISTS(SELECT 1 FROM dbo.tblMaterials m JOIN #BackendReportExcludedAccounts x ON x.ID=m.storageID WHERE m.ID=tblStation_DailySalse.materialID)"
+  },
+  {
+    "form": "frmBuyReports",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System\\PL\\frmBuyReports.cs",
+    "queries": 3,
+    "parameterizedInputs": " AND (@fromDate IS NULL OR TheDate>=@fromDate) AND TheDate<@endDate AND (@storageId=0 OR storageID=@storageId) AND (@materialId=0 OR materialID=@materialId) AND (@supplierId=0 OR moredAccountID=@supplierId) AND NOT EXISTS(SELECT 1 FROM #BackendReportExcludedAccounts x WHERE x.ID=storageID) AND NOT EXISTS(SELECT 1 FROM #BackendReportExcludedAccounts x WHERE x.ID=moredAccountID)"
+  },
+  {
+    "form": "frmGeneralReport",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System\\PL\\frmGeneralReport.cs",
+    "queries": 7,
+    "parameterizedInputs": " AND (@fromDate IS NULL OR thedate>=@fromDate) AND thedate<@endDate AND (@storageId=0 OR storageID=@storageId) AND (@materialId=0 OR materialID=@materialId) AND NOT EXISTS(SELECT 1 FROM #BackendReportExcludedAccounts x WHERE x.ID=storageID)"
+  },
+  {
+    "form": "frmStoreReport",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System\\PL\\frmStoreReport.cs",
+    "queries": 4,
+    "parameterizedInputs": " AND (@fromDate IS NULL OR en.thedate>=@fromDate) AND en.thedate<@endDate AND (@storageId=0 OR ed.storageID=@storageId) AND (@materialId=0 OR ed.materialID=@materialId) AND NOT EXISTS(SELECT 1 FROM #BackendReportExcludedAccounts x WHERE x.ID=ed.storageID)"
+  },
+  {
+    "form": "frmAjoorReprt",
+    "sourcePath": "D:\\TestApp\\PetroXSys\\PetroX\\Station_System\\PL\\frmAjoorReprt.cs",
+    "queries": 3,
+    "parameterizedInputs": " AND (@fromDate IS NULL OR ed.thedate>=@fromDate) AND ed.thedate<@endDate AND (@supplierId=0 OR mat.moredAccountID=@supplierId) AND (@materialId=0 OR mat.materialID=@materialId) AND NOT EXISTS(SELECT 1 FROM #BackendReportExcludedAccounts x WHERE x.ID=mat.moredAccountID) AND NOT EXISTS(SELECT 1 FROM #BackendReportExcludedAccounts x WHERE x.ID=ajoor.accountID)"
+  }
+]
